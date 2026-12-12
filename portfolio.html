@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shahana Sherin S | Computer Science Engineer</title>
+<meta name="claude:search" content="Personal developer portfolio for a final-year computer science student in Coimbatore. Shows internships in full-stack development and machine learning, projects, skills, certifications and contact links. Dark, glowing, interactive style with a cursor spotlight and project tabs.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0b1f;--surf:#17132e;--line:#2d2750;--tx:#ece9ff;--mut:#a9a3cf;--a:#ff5fa2;--b:#4de1d2;--glow:rgba(255,95,162,.18);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#faf8ff;--surf:#fff;--line:#ddd6f5;--tx:#1b1638;--mut:#5d5784;--a:#d6246e;--b:#0b8f84;--glow:rgba(214,36,110,.12)}}
+:root[data-theme="light"]{--bg:#faf8ff;--surf:#fff;--line:#ddd6f5;--tx:#1b1638;--mut:#5d5784;--a:#d6246e;--b:#0b8f84;--glow:rgba(214,36,110,.12)}
+:root[data-theme="dark"]{--bg:#0e0b1f;--surf:#17132e;--line:#2d2750;--tx:#ece9ff;--mut:#a9a3cf;--a:#ff5fa2;--b:#4de1d2;--glow:rgba(255,95,162,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(500px circle at var(--mx,70%) var(--my,20%),var(--glow),transparent 70%)}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--b);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:22px;align-items:center;padding:14px 6vw;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav b{font-family:'Space Grotesk';margin-right:auto}nav a{color:var(--mut);font-size:15px}
+nav button{background:none;border:1px solid var(--line);color:var(--tx);border-radius:99px;padding:4px 12px;cursor:pointer}
+section{position:relative;max-width:980px;margin:auto;padding:80px 6vw}
+.hero{padding-top:110px}
+.hero h1{font-size:clamp(44px,9vw,92px);font-weight:700;letter-spacing:-.03em}
+.hero h1 span{display:block;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{margin:22px 0 8px;font-size:20px;min-height:32px;color:var(--b);font-family:'Space Grotesk'}
+.role i{display:inline-block;width:2px;height:1em;background:var(--a);margin-left:3px;vertical-align:-3px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{max-width:60ch;color:var(--mut)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{padding:11px 20px;border-radius:10px;border:1px solid var(--line);color:var(--tx);font-weight:500}
+.btn.p{background:var(--a);border-color:var(--a);color:#fff;box-shadow:0 0 28px var(--glow)}
+.btn:hover{text-decoration:none;box-shadow:0 0 24px var(--glow)}
+h2{font-size:clamp(30px,5vw,44px);margin-bottom:30px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{background:var(--surf);border:1px solid var(--line);color:var(--mut);padding:9px 16px;border-radius:99px;cursor:pointer;font:inherit}
+.tabs button[aria-selected=true]{color:#fff;background:var(--a);border-color:var(--a);box-shadow:0 0 22px var(--glow)}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:28px}
+.panel[hidden]{display:none}
+.panel h3{font-size:26px;margin-bottom:6px}.panel .tag{color:var(--b);font-size:15px;margin-bottom:14px}
+ul{padding-left:20px;margin:0}li{margin:7px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid var(--line);border-radius:8px;padding:3px 11px;font-size:14px;color:var(--mut)}
+.tl{border-left:2px solid var(--line);padding-left:26px;margin-left:6px}
+.tl>div{position:relative;margin-bottom:34px}
+.tl>div::before{content:"";position:absolute;left:-34px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--a);box-shadow:0 0 14px var(--a)}
+.tl h3{font-size:22px}.tl .d{color:var(--b);font-size:15px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{margin:0;color:var(--mut);font-size:16px}
+footer{text-align:center;color:var(--mut);padding:50px 6vw 70px;font-size:15px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@media(max-width:640px){nav a{display:none}section{padding:60px 6vw}}
+</style>
+</head>
+<body>
+<nav><b>Shahana Sherin S</b><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button id="th" aria-label="Switch light or dark theme">Theme</button></nav>
+
+<section class="hero">
+<h1>Shahana<span>Sherin S</span></h1>
+<div class="role" aria-live="off"><span id="ty"></span><i></i></div>
+<p class="lead">Final-year Computer Science Engineering student at VSB College of Engineering Technical Campus, Coimbatore. I'm strong in Java, SQL, data structures and OOP, and I have built and deployed a full-stack web app. I'm applying for Programmer Analyst Trainee and software engineer roles at Cognizant.</p>
+<div class="btns"><a class="btn p" href="#work">See my projects</a><a class="btn" href="mailto:shahanasherin1605@gmail.com">Email me</a><a class="btn" href="https://github.com/shahanasherin1605" target="_blank" rel="noopener">GitHub</a></div>
+</section>
+
+<section id="work">
+<h2>Projects</h2>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="0">SafeEye AI</button>
+<button role="tab" aria-selected="false" data-t="1">E-Commerce Website</button>
+<button role="tab" aria-selected="false" data-t="2">Stress Analyzer</button>
+</div>
+<div class="panel" role="tabpanel">
+<h3>SafeEye AI</h3><div class="tag">Real-time driver monitoring</div>
+<ul><li>A multimodal driver monitoring system that works from live webcam input.</li><li>Built for the Tata Technologies InnoVent-27 hackathon, with problem statement, competitor benchmarking and a ten-slide concept deck.</li></ul>
+<div class="chips"><span>Python</span><span>MediaPipe</span><span>OpenCV</span><span>NumPy</span></div>
+</div>
+<div class="panel" hidden>
+<h3>E-Commerce Website</h3><div class="tag">Full-stack, deployed</div>
+<ul><li>Complete store for customized gifts, covering front end and back end.</li><li>Responsive, category-based product pages, with contact and social links to help customers reach the shop.</li><li>Deployed online so customers can use it today.</li></ul>
+<div class="chips"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>SQL</span></div>
+</div>
+<div class="panel" hidden>
+<h3>Stress Analyzer</h3><div class="tag">Web app for understanding stress</div>
+<ul><li>Website that helps users assess and understand their stress levels.</li><li>Responsive interface that stays consistent across devices.</li><li>Interactive chatbot that uses prompt engineering to give personalized virtual assistance.</li></ul>
+<div class="chips"><span>HTML/CSS</span><span>JavaScript</span><span>Prompt engineering</span></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="tl">
+<div><h3>AI &amp; ML Intern, Viruzverse Solutions</h3><div class="d">Dec 2025 to Jan 2026</div><ul><li>Applied AI/ML techniques to project tasks, contributing to model development and testing.</li><li>Tested and validated model outputs, then refined the approach from mentor feedback.</li></ul></div>
+<div><h3>Full Stack Intern, Gateway Software Solutions</h3><div class="d">Jun 2025 to Jul 2025</div><ul><li>Worked on full-stack tasks across the end-to-end web application workflow.</li><li>Built responsive front-end interfaces and connected them to back-end functionality.</li></ul></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills and learning</h2>
+<div class="grid">
+<div class="card"><h3>Core CS</h3><p>Data Structures and Algorithms, Object-Oriented Programming, DBMS</p></div>
+<div class="card"><h3>Languages</h3><p>Java, SQL, Python, HTML/CSS</p></div>
+<div class="card"><h3>Web</h3><p>React.js, Node.js, Express.js</p></div>
+<div class="card"><h3>Tools</h3><p>VS Code, Git/GitHub, Canva</p></div>
+<div class="card"><h3>Certifications</h3><p>Google Cloud Computing (NPTEL), Java for Beginners and Java Language Features (Infosys Springboard), AI Use Cases and Applications (AWS)</p></div>
+<div class="card"><h3>Community</h3><p>Organized Code Quest Tech 2K25 with the Coding Club. Presented project work at Kumaraguru College of Technology and a paper at Coimbatore Institute of Technology.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let's talk</h2>
+<p class="lead">I'm ready to join Cognizant as a Programmer Analyst Trainee or software engineer and learn on real projects. The quickest way to reach me is email.</p>
+<div class="btns">
+<a class="btn p" href="mailto:shahanasherin1605@gmail.com">shahanasherin1605@gmail.com</a>
+<a class="btn" href="https://linkedin.com/in/shahana-sherin-s-0190432a6" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/shahanasherin1605" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://leetcode.com/u/shahanasherin1605" target="_blank" rel="noopener">LeetCode</a>
+</div>
+</section>
+<footer>Shahana Sherin S, Coimbatore, Tamil Nadu</footer>
+
+<script>
+var tabs=document.querySelectorAll('.tabs button'),ps=document.querySelectorAll('.panel');
+tabs.forEach(function(b){b.onclick=function(){tabs.forEach(function(x,i){var on=x===b;x.setAttribute('aria-selected',on);ps[i].hidden=!on})}});
+document.addEventListener('pointermove',function(e){var s=document.body.style;s.setProperty('--mx',e.clientX+'px');s.setProperty('--my',e.clientY+'px')});
+var words=['Java and SQL developer','Full-stack web developer','Problem solver on LeetCode'],wi=0,ci=0,del=false,el=document.getElementById('ty');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=words[0]}else{(function t(){var w=words[wi];ci+=del?-1:1;el.textContent=w.slice(0,ci);var d=del?35:75;if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;wi=(wi+1)%words.length;d=300}setTimeout(t,d)})()}
+document.getElementById('th').onclick=function(){var r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==='dark':!matchMedia('(prefers-color-scheme:light)').matches;r.dataset.theme=dark?'light':'dark'};
+</script>
+</body>
+</html>
